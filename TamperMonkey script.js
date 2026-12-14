@@ -4,8 +4,10 @@
 // @version      2.2
 // @description  Automatically sync watch status and video playback from Miruro to Discord RPC
 // @author       Assistant
-// @match        *://*.miruro.cx/*
+// @match        *://*.miruro.tv/*
 // @match        *://*.miruro.to/*
+// @match        *://*.miruro.online/*
+// @match        *://*/*
 // @grant        none
 // @run-at       document-idle
 // @allFrames    true
